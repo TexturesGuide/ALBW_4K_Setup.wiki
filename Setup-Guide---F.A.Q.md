@@ -21,7 +21,7 @@ For SteamDeck users the installation is slightly different, and there are two al
 
  
 ## Method #2- The manual method:
-Go into desktop mode. First install Citra manually [using something like Flatpak](https://flathub.org/apps/details/org.citra_emu.citra). If you installed Citra using Flatpak or Emudeck, your Citra directory will be located inside of ~/.var/app/org.citra_emu.citra/data/citra-emu - You must first [right click inside the Citra directory > Menu > Check the box for "Show Hidden Files"](https://i.imgur.com/NsIv3yl.jpg) or else you may not be able to access the citra folder. This will make it possible to navigate to the necessary citra-emu folder. The rest of the installation is the same as for Linux/MacOS, which you can find above.
+Go into desktop mode. First install a 3ds emulator [using something like Flatpak](https://flathub.org/apps/details/org.citra_emu.citra). If you installed the emulator using Flatpak or Emudeck, your emulator directory will be located inside of ~/.var/app/org.citra_emu.citra/data/citra-emu - You must first [right click inside the emulator directory > Menu > Check the box for "Show Hidden Files"](https://i.imgur.com/NsIv3yl.jpg) or else you may not be able to access the emulator folder. This will make it possible to navigate to the necessary emulator folder. The rest of the installation is the same as for Linux/MacOS, which you can find above.
 
 ​
 
