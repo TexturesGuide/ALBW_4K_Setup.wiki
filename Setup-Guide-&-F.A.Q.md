@@ -27,7 +27,7 @@ The manual method: Go into desktop mode. First install a 3ds emulator manually (
 ## For Android users:
 The process is very similar to that of Mac and Linux. First download the latest version of a 3ds emulator, install it on your device and try running your game rom in it to make sure everything is working before installing the texture pack itself. Next, download the 1080p version of the texture pack on your device (the 4K version might not work on some android devices) and extract it using any .zip unarchival app (some android versions have this feature built in, whilst some require a third party app to unzip .zip files). Once that is done, open the texture pack folder and navigate to the user > load > textures folder.
 
-Next, copy the folder called "00040000000EC300" to this location on your device; Internal Storage/citra-emu/load/textures
+Next, copy the folder called "00040000000EC300" to this location on your device; Internal Storage/"emulatorname"-emu/load/textures
 
 **IMPORTANT: If you are playing the European (PAL) version of the game, you _MUST_ rename the folder from 00040000000EC300 to 00040000000EC400 or else the custom textures won't display!**
 
