@@ -1,29 +1,26 @@
-# [Video Preview](https://www.youtube.com/watch?v=qPccNwzhfV8)
-
 # Installation:
 
-## For Windows users:
-There is minimal installation required! Simply extract the folder on your desktop (or if that's not possible, preferably on your fastest hard drive), and start the emulator using "Zelda ALBW 4K.exe" then get [your own dumped game rom](https://3ds.hacks.guide/dumping-titles-and-game-cartridges.html) of Zelda: A Link Between Worlds and load it.
-**NO GAME ROM OR GAME FILES ARE INCLUDED WITH THIS TEXTURE PACK. DO NOT ASK FOR THEM HERE OR ON DISCORD, OR YOU WILL BE MUTED.**
+### If you're on Windows, Mac or Linux:
+Manually download a 3ds emulator for your operating system. Then run the emulator and add your game rom directory so that the game appears in the games list. Next, copy the .PNG files from the load folder inside the user folder in the texture pack directory into the custom textures directory for the game, which you can access by opening up the emulator and right clicking on the game in the games list > "Open Custom Textures Location". Once the files have been copied over, make sure to enable "Load Custom Textures" in the Graphics Settings > Advanced tab, or else the custom textures won't load. Then set the "Internal Resolution" in the Graphics Settings to a higher value than the default 1x (start with 2x and increase from there, if it starts to lag lower the internal resolution again). Also make sure to disable "Preload custom textures" in the emulator Graphics Settings, or else the game might not start. Lastly, you need to bind your controller inside of the Controller Settings (this differs depending on which controller you're using, so you need to set the bindings manually to which ever way fits your play-style the best!).
 
- 
 
-## If you're on Mac or Linux:
-Manually download a 3ds emulator for your operating system and copy all the folders and files inside from the texture pack's "user" folder over to your default emulator directory. On macOS and most distributions of Linux, that would be inside of ~/.local/share/citra-emu/. Then make sure to enable "Load Custom Textures" in the emulator Graphics Settings > Advanced tab, or else the custom textures won't load!
+If you are playing the PAL (European) or JAP (Japanese) version of the game, you must also rename the textures folder to its proper game ID: Inside of the texture pack folder, navigate to _\user\load\textures\_ (right click the game in the games list > "Open Custom Texture Location") and copy all the files inside of _00040000000EC300_ into either 00040000000EC200 (japanese version) or 00040000000EC400 (European / PAL version).
 
-​
+IMPORTANT: If you want to bind the bottom touch screen to buttons on your controller, MAKE SURE to enable "Use button mapping" inside of the emulator Controls menu > Motion / Touch..., or else the bottom touch screen won't respond to any button inputs! That's it, enjoy!
 
-## For SteamDeck users:
+NO GAME ROM, EMULATORS OR GAME FILES ARE INCLUDED WITH THIS TEXTURE PACK. DO NOT ASK FOR THEM HERE OR ON DISCORD, OR YOU WILL BE MUTED.
 
-For SteamDeck users the installation is slightly different, and there are two alternate ways to do it (one is a fair bit simpler than the other):
-​
+### For SteamDeck users:
+The installation is slightly different, and there are two alternate ways to do it (one is a fair bit simpler than the other):
 
-## Method #1- Using RetroDeck:
-[Follow the instructions here](https://retrodeck.readthedocs.io/en/latest/) on how to install texture packs into RetroDeck (faster and simpler than installing manually)
 
- 
-## Method #2- The manual method:
-Go into desktop mode. First install a 3ds emulator [using something like Flatpak](https://flathub.org/apps/details/org.citra_emu.citra). If you installed the emulator using Flatpak or Emudeck, your emulator directory will be located inside of ~/.var/app/org.citra_emu.citra/data/citra-emu - You must first [right click inside the emulator directory > Menu > Check the box for "Show Hidden Files"](https://i.imgur.com/NsIv3yl.jpg) or else you may not be able to access the emulator folder. This will make it possible to navigate to the necessary emulator folder. The rest of the installation is the same as for Linux/MacOS, which you can find above.
+### Method #1- Using RetroDeck (might no longer work, but in case it works its the easiest method):
+[Follow the instructions here](https://github.com/XargonWan/RetroDECK/wiki/Citra%3A-Texture-Packs) on how to install texture packs into RetroDeck (faster and simpler than installing manually). Make sure to disable "Preload custom textures" in the emulator Graphics Settings, or else the game might not start.
+
+
+
+### Method #2-
+The manual method: Go into desktop mode. First install a 3ds emulator manually (you will need to find and provide this yourself). If you installed an emulator using Flatpak or Emudeck, your directory will be located inside of ~/.var/app/org."emulatorname"."emulator"/data/"emulator-emu" - You must first [right click inside the emulator directory > Menu > Check the box for "Show Hidden Files"](https://i.imgur.com/NsIv3yl.jpg) or else you may not be able to access the emulator folder. This will make it possible to navigate to the necessary emulator folder. The rest of the installation is the same as for Linux/MacOS, which you can find above. Make sure to disable "Preload custom textures" in the emulator Graphics Settings, or else the game might not start.
 
 ​
 
@@ -46,7 +43,7 @@ Enjoy!
 
 ## How do I get the game rom?
 
-No game files are distributed with this texture pack, since that would be illegal. You need to get the game rom yourself. The legal way is to dump the game yourself from your own 3DS or 2DS console. [Information on how to dump your own game rom legally can be found here.](https://3ds.hacks.guide/dumping-titles-and-game-cartridges.html)
+No game assets, roms, keys, emulators or other associated files are distributed with this texture pack for legal reasons. You need to provide the game rom yourself if you wish to emulator the game. The conventionally legal way is to dump the game rom yourself from your own 3DS or 2DS console (you can easily find more information about this subject online).
 
 
 
@@ -70,7 +67,9 @@ This can occur for various reasons:
 
 * If nothing else works, please get in contact with me (see above!)
 
-​
+​## Set a custom emulator icon (highly recommended):
+
+You can easily replace the icon of any program you wish using a freeware tool called [ResourceHacker](https://www.angusj.com/resourcehacker/). It's old, and the website feels a bit sketchy, but the tool is clean and works really well. Simple start the tool and load the .exe you want to replace the icon for inside the tool, then navigate to the "Icon" folder, and right click the icon in the list (or several, if there are multiple). Select "replace icon" and select the icon (.ico, you can convert a .png into a .ico file for free using a plethora of free online tools out there) on your PC you want to use. Then save! Just because I'm cool like that, [here's an icon I've made myself you can use which has an appropriate theme](https://drive.google.com/drive/folders/17flbmD-ttUo0F6nMRs5yypOXp8Qa25Wy?usp=sharing).
 
 ## Some textures are looking really weird / being replaced with other textures!
 
