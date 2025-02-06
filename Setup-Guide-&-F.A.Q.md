@@ -83,9 +83,11 @@ This can occur for various reasons:
 
 * Try lowering the internal resolution in the Graphics Settings in the emulator.
 
-* Try disabling “Load Custom Textures” in the Graphics Settings. If this solves your problem, please get in contact with me either through [Patreon Private Messages](https://www.patreon.com/henrikomagnifico) or on [Discord](https://discord.gg/henriko-magnifico-official-discord-246959068298608640).
+* Try disabling “Load Custom Textures” in the Graphics Settings.
 
-* If nothing else works, please get in contact with me (see above!)
+* **If you are using ReShade AND you have an AMD Graphics Card, that could also be the reason.** There appears to be be some kind of compatibility issue with Reshade and 3ds emulators at the moment, which results in games crashing whenever Reshade is installed. _**One workaround has been found**_ for this issue so far: You need to re-install ReShade, but this time select _**"DirectX11/12"**_ during the installation process instead of Vulkan when installing it. The emulator should still be set to use Vulkan in the graphics settings. This has been reported to fix the issue for some.
+
+* If nothing else works, please get in contact with me either through [Patreon Private Messages](https://www.patreon.com/henrikomagnifico) or on [Discord](https://discord.gg/henriko-magnifico-official-discord-246959068298608640).
 
 ​## Set a custom emulator icon (highly recommended):
 
